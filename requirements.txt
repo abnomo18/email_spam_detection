@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+spacy
+nltk
+seaborn
+matplotlib
+fastapi
+streamlit
+svm
+imblearn
