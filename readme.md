@@ -1,4 +1,4 @@
-# Email Spam Detection Engine & Web Application
+# Email Spam Detection
 
 An end-to-end Machine Learning and Natural Language Processing (NLP) application designed to classify raw email content as either **Ham** (Legitimate) or **Spam** (Unsolicited). The pipeline leverages `SpaCy` lemmatization, `TF-IDF` feature vectorization, synthetic oversampling (`SMOTE`) for handling class imbalance, and a probability-calibrated `Support Vector Classifier (SVC)`. The model is deployed via an interactive `Streamlit` web interface.
 
